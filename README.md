@@ -93,7 +93,19 @@ streamlit run app.py
 
 ## Dashboard Screenshots
 
-Add captured screenshots of the running dashboard to the `screenshots/` directory (e.g., Executive Overview, Sales Analytics, Sales Forecasting, Batch Forecast Analysis, Model Performance).
+- `screenshots/01_executive_overview.png` – Executive Overview
+- `screenshots/02_sales_analytics.png` – Sales Analytics
+- `screenshots/03_sales_forecasting.png` – Interactive Sales Forecasting
+- `screenshots/04_batch_forecast_analysis.png` – Batch Forecast Analysis
+- `screenshots/05_model_performance.png` – Model Performance & Validation
+- `screenshots/06_business_insights.png` – Business Insights
+
+![Executive Overview](screenshots/01_executive_overview.png)
+![Sales Analytics](screenshots/02_sales_analytics.png)
+![Sales Forecasting](screenshots/03_sales_forecasting.png)
+![Batch Forecast Analysis](screenshots/04_batch_forecast_analysis.png)
+![Model Performance](screenshots/05_model_performance.png)
+![Business Insights](screenshots/06_business_insights.png)
 
 ## Limitations & Future Enhancements
 

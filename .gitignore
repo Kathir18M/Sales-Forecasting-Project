@@ -1,0 +1,34 @@
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Original Kaggle CSV datasets (excluded to respect Kaggle data redistribution rules)
+data/*.csv
+!data/README.md
+
+# Large binary model artifact (>100 MB GitHub file limit; regenerate via notebook if needed)
+artifacts/sales_forecasting_model.pkl
+
+# Jupyter & Colab checkpoints
+.ipynb_checkpoints/
+
+# Local secrets & environment files
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Temporary & OS files
+*.tmp
+*.log
+*.zip
+.DS_Store
+Thumbs.db
